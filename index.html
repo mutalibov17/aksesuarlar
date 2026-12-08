@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TECHZONE — Premium Phone & Tech Accessories Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Page Loader -->
+  <div id="pageLoader" class="page-loader">
+    <div class="loader-content">
+      <div class="loader-ring"></div>
+      <span class="loader-brand">TECH<span>ZONE</span></span>
+    </div>
+  </div>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <p><i class="fa-solid fa-bolt"></i> Free Express Delivery across Tashkent & Uzbekistan on orders over 500,000 UZS</p>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header id="header" class="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="TECHZONE Home">
+        <span class="logo-icon"><i class="fa-solid fa-microchip"></i></span>
+        <span class="logo-text">TECH<span>ZONE</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#catalog" class="nav-link" data-nav-filter="all">All Products</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#new-arrivals" class="nav-link">New Arrivals</a>
+        <a href="#discounts" class="nav-link">Discounts</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="searchToggleBtn" class="icon-btn" aria-label="Search Products" title="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button id="wishlistBtn" class="icon-btn" aria-label="Wishlist" title="Wishlist">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge" id="wishlistCount">0</span>
+        </button>
+        <button id="cartBtn" class="icon-btn" aria-label="Shopping Cart" title="Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-toggle" aria-label="Open Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Quick Search Bar -->
+    <div id="navSearchBar" class="nav-search-bar">
+      <div class="container nav-search-inner">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="navSearchInput" placeholder="Search cases, MagSafe chargers, ANC earbuds, GaN adapters..." />
+        <button id="navSearchClose" class="icon-btn" aria-label="Close Search"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section with 4-Slide Automatic Carousel -->
+  <section id="home" class="hero">
+    <div class="hero-slides" id="heroSlides">
+      <!-- Slide 1 -->
+      <div class="hero-slide active" style="background-image: linear-gradient(105deg, rgba(6,10,19,0.92) 0%, rgba(6,10,19,0.65) 55%, rgba(0,113,227,0.28) 100%), url('https://images.unsplash.com/photo-1616348436168-de43ad0db179?auto=format&fit=crop&w=1920&q=85');">
+        <div class="container hero-content">
+          <span class="hero-eyebrow"><i class="fa-solid fa-sparkles"></i> NEXT-GEN MOBILE ECOSYSTEM</span>
+          <h1 class="hero-title">Upgrade Your Tech Lifestyle</h1>
+          <p class="hero-subtitle">Discover Premium Accessories for Your Devices — precision-engineered MagSafe cases, ultra-fast GaN chargers, and studio-grade wireless audio.</p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#categories" class="btn btn-glass">Explore Collection</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="hero-slide" style="background-image: linear-gradient(105deg, rgba(6,10,19,0.92) 0%, rgba(6,10,19,0.65) 55%, rgba(0,113,227,0.28) 100%), url('https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=1920&q=85');">
+        <div class="container hero-content">
+          <span class="hero-eyebrow"><i class="fa-solid fa-bolt"></i> 140W GALLIUM NITRIDE POWER</span>
+          <h2 class="hero-title">Upgrade Your Tech Lifestyle</h2>
+          <p class="hero-subtitle">Discover Premium Accessories for Your Devices — intelligent power delivery stations and magnetic Qi2 wireless charging docks built for speed.</p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-primary" data-hero-cat="Chargers">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#categories" class="btn btn-glass">Explore Collection</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="hero-slide" style="background-image: linear-gradient(105deg, rgba(6,10,19,0.92) 0%, rgba(6,10,19,0.65) 55%, rgba(0,113,227,0.28) 100%), url('https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1920&q=85');">
+        <div class="container hero-content">
+          <span class="hero-eyebrow"><i class="fa-solid fa-headphones"></i> ADAPTIVE SPATIAL AUDIO</span>
+          <h2 class="hero-title">Upgrade Your Tech Lifestyle</h2>
+          <p class="hero-subtitle">Discover Premium Accessories for Your Devices — lossless wireless headphones and hybrid noise-cancelling earbuds crafted for pure immersion.</p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-primary" data-hero-cat="Headphones">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#categories" class="btn btn-glass">Explore Collection</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="hero-slide" style="background-image: linear-gradient(105deg, rgba(6,10,19,0.92) 0%, rgba(6,10,19,0.65) 55%, rgba(0,113,227,0.28) 100%), url('https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=1920&q=85');">
+        <div class="container hero-content">
+          <span class="hero-eyebrow"><i class="fa-solid fa-shield-halved"></i> AEROSPACE ARAMID & TITANIUM</span>
+          <h2 class="hero-title">Upgrade Your Tech Lifestyle</h2>
+          <p class="hero-subtitle">Discover Premium Accessories for Your Devices — ultra-thin carbon armor cases and sapphire-grade anti-reflective screen protectors.</p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-primary" data-hero-cat="Phone Cases">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#categories" class="btn btn-glass">Explore Collection</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Controls -->
+    <button class="hero-arrow hero-prev" id="heroPrev" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="hero-arrow hero-next" id="heroNext" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="hero-dots" id="heroDots">
+      <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+      <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+      <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+      <button class="hero-dot" data-slide="3" aria-label="Slide 4"></button>
+    </div>
+  </section>
+
+  <!-- Product Categories (10 Categories) -->
+  <section id="categories" class="section categories-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">CURATED COLLECTIONS</span>
+          <h2 class="section-title">Shop by Category</h2>
+        </div>
+        <p class="section-desc">Explore 10 specialized accessory departments engineered for seamless daily performance.</p>
+      </div>
+
+      <div class="categories-grid" id="categoriesGrid">
+        <!-- Populated dynamically via script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Best Sellers Carousel Section -->
+  <section id="best-sellers" class="section dark-surface reveal">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">MOST LOVED</span>
+          <h2 class="section-title">Best Sellers</h2>
+        </div>
+        <div class="carousel-controls">
+          <button class="circle-btn" id="bestPrev" aria-label="Scroll Left"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="circle-btn" id="bestNext" aria-label="Scroll Right"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="product-carousel" id="bestSellersCarousel">
+        <!-- Populated dynamically via script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Catalog (60 Products with Search, Filter, Sort & Pagination) -->
+  <section id="catalog" class="section catalog-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">COMPLETE LINEUP • 60 ORIGINALS</span>
+          <h2 class="section-title">All Tech Accessories</h2>
+        </div>
+        <div class="catalog-counter" id="catalogCounter">Showing 12 of 60 products</div>
+      </div>
+
+      <!-- Filter & Sort Toolbar -->
+      <div class="catalog-toolbar">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="catalogSearch" placeholder="Search by name, model, or feature..." />
+          <button id="clearSearchBtn" class="clear-input-btn" title="Clear search"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="toolbar-controls">
+          <select id="categorySelect" class="control-select" aria-label="Filter by Category">
+            <option value="All">All Categories (60)</option>
+            <option value="Phone Cases">Phone Cases (12)</option>
+            <option value="Chargers">Chargers (8)</option>
+            <option value="Wireless Chargers">Wireless Chargers (6)</option>
+            <option value="Headphones">Headphones (4)</option>
+            <option value="Earbuds">Earbuds (4)</option>
+            <option value="Power Banks">Power Banks (6)</option>
+            <option value="Screen Protectors">Screen Protectors (6)</option>
+            <option value="Cables">Cables (5)</option>
+            <option value="Phone Holders">Phone Holders (4)</option>
+            <option value="Smart Accessories">Smart Accessories (5)</option>
+          </select>
+
+          <select id="sortSelect" class="control-select" aria-label="Sort Products">
+            <option value="popular">Sort: Most Popular</option>
+            <option value="newest">Sort: Newest Arrivals</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Highest Rated</option>
+          </select>
+
+          <button id="discountOnlyBtn" class="filter-chip" type="button">
+            <i class="fa-solid fa-percent"></i> Discounts Only
+          </button>
+
+          <button id="resetFiltersBtn" class="filter-chip reset-chip" type="button">
+            <i class="fa-solid fa-rotate-left"></i> Reset
+          </button>
+        </div>
+      </div>
+
+      <!-- Quick Category Pills -->
+      <div class="category-pills" id="categoryPills"></div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid">
+        <!-- Populated dynamically via script.js -->
+      </div>
+
+      <!-- Pagination / Load More -->
+      <div class="catalog-pagination">
+        <button id="loadMoreBtn" class="btn btn-primary">
+          Load More Products <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="pagination-pages" id="paginationPages"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Offers Banner & Featured Deals -->
+  <section id="discounts" class="section offers-section reveal">
+    <div class="container">
+      <div class="promo-banner">
+        <div class="promo-text">
+          <span class="promo-badge"><i class="fa-solid fa-fire"></i> LIMITED-TIME FLASH DEALS</span>
+          <h2>Save Up to 35% on Flagship Charging & Audio Bundles</h2>
+          <p>Upgrade your desk and travel setup with certified GaN chargers, MagSafe wallets, and ANC earbuds at exclusive seasonal pricing.</p>
+          <a href="#catalog" id="viewAllDealsBtn" class="btn btn-primary">View All Discounted Items <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="promo-countdown">
+          <div class="time-box"><span id="cdDays">02</span><small>Days</small></div>
+          <div class="time-box"><span id="cdHours">14</span><small>Hours</small></div>
+          <div class="time-box"><span id="cdMins">38</span><small>Mins</small></div>
+          <div class="time-box"><span id="cdSecs">45</span><small>Secs</small></div>
+        </div>
+      </div>
+
+      <div class="products-grid compact-grid" id="specialOffersGrid">
+        <!-- Populated dynamically via script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- New Arrivals Section -->
+  <section id="new-arrivals" class="section dark-surface reveal">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">JUST LANDED • 2026 EDITION</span>
+          <h2 class="section-title">New Arrivals</h2>
+        </div>
+        <a href="#catalog" id="seeAllNewBtn" class="btn btn-outline-light">Explore All New Releases</a>
+      </div>
+
+      <div class="products-grid compact-grid" id="newArrivalsGrid">
+        <!-- Populated dynamically via script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose TECHZONE -->
+  <section id="about" class="section why-section reveal">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-tag">THE TECHZONE STANDARD</span>
+        <h2 class="section-title">Why Choose TECHZONE?</h2>
+        <p class="section-desc">We combine Apple-level industrial design aesthetics with certified hardware safety and rapid local fulfillment.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-certificate"></i></div>
+          <h3>100% Certified Authentic</h3>
+          <p>Every charger, cable, and wireless dock passes MFi, Qi2, and USB-IF safety standards with surge protection.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3>Same-Day Tashkent Delivery</h3>
+          <p>Express courier dispatch within 3 hours in Tashkent and 24–48 hour delivery across all regions of Uzbekistan.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-shield-check"></i></div>
+          <h3>12-Month Official Warranty</h3>
+          <p>Instant hassle-free replacement guarantee on all electronic accessories, power banks, and audio devices.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+          <h3>24/7 Tech Concierge</h3>
+          <p>Need compatibility help for your iPhone, Samsung Galaxy, or Pixel? Our specialists respond within minutes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Carousel -->
+  <section id="reviews" class="section reviews-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">VERIFIED BUYERS</span>
+          <h2 class="section-title">Customer Reviews</h2>
+        </div>
+        <div class="carousel-controls">
+          <button class="circle-btn" id="revPrev" aria-label="Previous Review"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="circle-btn" id="revNext" aria-label="Next Review"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="reviews-track" id="reviewsTrack">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"The Titanium Aramid MagSafe case feels unbelievably thin yet solid. Magnets lock onto my car mount with zero wobble. Delivered to Yunusabad in under 2 hours!"</p>
+          <div class="review-author">
+            <div class="avatar">AK</div>
+            <div>
+              <h4>Azizbek Karimov</h4>
+              <span>Tashkent • Verified Buyer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Bought the 100W GaN Pro 4-Port charger and braided 240W USB-C cable. Charges my MacBook and iPhone simultaneously without getting hot. Best tech store in Uzbekistan."</p>
+          <div class="review-author">
+            <div class="avatar">MR</div>
+            <div>
+              <h4>Madina Rakhimova</h4>
+              <span>Samarkand • Verified Buyer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Studio ANC Pro Over-Ear headphones rival flagship models twice the price. Crisp highs, deep bass, and 45-hour battery life. Packaging felt straight out of Cupertino."</p>
+          <div class="review-author">
+            <div class="avatar">ST</div>
+            <div>
+              <h4>Sardor Tursunov</h4>
+              <span>Tashkent • Verified Buyer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"The Sapphire Anti-Reflective Glass Protector went on dust-free on the first try using the alignment frame. Screen clarity outdoors in bright sun is noticeably better."</p>
+          <div class="review-author">
+            <div class="avatar">DN</div>
+            <div>
+              <h4>Dilnoza Nazarova</h4>
+              <span>Bukhara • Verified Buyer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion Section -->
+  <section id="faq" class="section faq-section reveal">
+    <div class="container faq-container">
+      <div class="section-header centered">
+        <span class="section-tag">SUPPORT & ANSWERS</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item active">
+          <button class="faq-question">
+            <span>Are all TECHZONE chargers and MagSafe accessories safe for battery health?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. Every charger, power bank, and wireless dock in our catalog features smart temperature-monitoring IC chips, over-voltage protection, and certified PD 3.1 / Qi2 protocols to protect long-term smartphone battery health.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How fast is delivery across Tashkent and other regions of Uzbekistan?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Orders in Tashkent are delivered within 2 to 4 hours via our express courier team. Regional deliveries to Samarkand, Bukhara, Fergana, Namangan, and all other provinces take 24–48 hours. Orders over 500,000 UZS qualify for free shipping.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What payment methods do you accept?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>We support Payme, Click, Uzcard, Humo, Visa/Mastercard, and Cash on Delivery upon inspecting your order.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is your warranty and return policy?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>All electronic accessories include a 12-month official TECHZONE warranty. Unused items in original packaging can also be exchanged or returned within 14 days of purchase.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Subscription -->
+  <section class="section newsletter-section reveal">
+    <div class="container">
+      <div class="newsletter-box">
+        <div class="newsletter-content">
+          <span class="section-tag">VIP ACCESS</span>
+          <h2>Get 10% Off Your First Order</h2>
+          <p>Subscribe for early access to limited-edition drops, firmware updates, and private member discounts.</p>
+        </div>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe <i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-icon"><i class="fa-solid fa-microchip"></i></span>
+          <span class="logo-text">TECH<span>ZONE</span></span>
+        </a>
+        <p class="footer-about">
+          TECHZONE is Uzbekistan’s premier destination for architectural-grade smartphone accessories, GaN charging systems, and high-fidelity wireless audio.
+        </p>
+        <div class="social-links">
+          <a href="https://t.me/techzone_uz" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="social-btn">
+            <i class="fa-brands fa-telegram"></i> Telegram
+          </a>
+          <a href="https://instagram.com/techzone.uz" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-btn">
+            <i class="fa-brands fa-instagram"></i> Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#catalog">All Products (60)</a></li>
+          <li><a href="#new-arrivals">New Arrivals</a></li>
+          <li><a href="#discounts">Special Discounts</a></li>
+          <li><a href="#about">Why Choose Us</a></li>
+          <li><a href="#faq">FAQ & Warranty</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Top Categories</h4>
+        <ul>
+          <li><a href="#catalog" data-footer-cat="Phone Cases">Phone Cases</a></li>
+          <li><a href="#catalog" data-footer-cat="Chargers">Fast GaN Chargers</a></li>
+          <li><a href="#catalog" data-footer-cat="Wireless Chargers">Wireless Chargers</a></li>
+          <li><a href="#catalog" data-footer-cat="Headphones">Wireless Headphones</a></li>
+          <li><a href="#catalog" data-footer-cat="Earbuds">ANC Earbuds</a></li>
+          <li><a href="#catalog" data-footer-cat="Power Banks">Power Banks</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-location-dot"></i> Amir Temur Avenue 107B, Tashkent, Uzbekistan</li>
+          <li><i class="fa-solid fa-phone"></i> +998 (71) 200-88-99</li>
+          <li><i class="fa-solid fa-envelope"></i> support@techzone.uz</li>
+          <li><i class="fa-solid fa-clock"></i> Daily: 09:00 – 22:00</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 TECHZONE. All rights reserved. Designed for modern mobile ecosystems.</p>
+      <div class="payment-badges">
+        <span>UZCARD</span>
+        <span>HUMO</span>
+        <span>PAYME</span>
+        <span>CLICK</span>
+        <span>VISA</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div id="drawerOverlay" class="drawer-overlay"></div>
+  <aside id="cartDrawer" class="side-drawer" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <h3><i class="fa-solid fa-bag-shopping"></i> Your Cart (<span id="drawerCartCount">0</span>)</h3>
+      <button id="closeCartBtn" class="icon-btn" aria-label="Close Cart"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div id="cartItemsContainer" class="drawer-body">
+      <!-- Populated dynamically -->
+    </div>
+
+    <div class="drawer-footer">
+      <div class="free-ship-note" id="freeShipNote">Add 500,000 UZS for FREE delivery</div>
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">0 UZS</strong>
+      </div>
+      <div class="summary-row">
+        <span>Delivery Fee</span>
+        <strong id="cartDelivery">30,000 UZS</strong>
+      </div>
+      <div class="summary-row total-row">
+        <span>Total</span>
+        <strong id="cartTotal">0 UZS</strong>
+      </div>
+      <button id="openCheckoutBtn" class="btn btn-primary btn-block" disabled>
+        Proceed to Checkout <i class="fa-solid fa-lock"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Wishlist Drawer -->
+  <aside id="wishlistDrawer" class="side-drawer" aria-label="Wishlist">
+    <div class="drawer-header">
+      <h3><i class="fa-solid fa-heart"></i> Saved Wishlist (<span id="drawerWishCount">0</span>)</h3>
+      <button id="closeWishBtn" class="icon-btn" aria-label="Close Wishlist"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div id="wishlistItemsContainer" class="drawer-body">
+      <!-- Populated dynamically -->
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div id="quickViewModal" class="modal" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-modal="quickViewModal"></div>
+    <div class="modal-card quick-view-card">
+      <button class="modal-close" data-close-modal="quickViewModal" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+      <div id="quickViewContent" class="quick-view-grid">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkoutModal" class="modal" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-modal="checkoutModal"></div>
+    <div class="modal-card checkout-card">
+      <button class="modal-close" data-close-modal="checkoutModal" aria-label="Close Checkout"><i class="fa-solid fa-xmark"></i></button>
+      <div class="checkout-header">
+        <span class="demo-pill">DEMO CHECKOUT • NO REAL CHARGES</span>
+        <h2>Complete Your Order</h2>
+        <p>Fast doorstep delivery across Tashkent and all regions of Uzbekistan.</p>
+      </div>
+
+      <div class="checkout-grid">
+        <form id="checkoutForm" class="checkout-form">
+          <div class="form-group">
+            <label for="custName">Full Name *</label>
+            <input type="text" id="custName" placeholder="e.g., Jahongir Alimov" required />
+          </div>
+
+          <div class="form-group">
+            <label for="custPhone">Phone Number *</label>
+            <input type="tel" id="custPhone" placeholder="+998 90 123 45 67" required />
+          </div>
+
+          <div class="form-group">
+            <label for="custAddress">Delivery Address *</label>
+            <textarea id="custAddress" rows="3" placeholder="City, District, Street, Building / Apartment" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>Payment Method *</label>
+            <div class="payment-options">
+              <label class="pay-option">
+                <input type="radio" name="paymentMethod" value="Payme / Click" checked />
+                <span><i class="fa-solid fa-mobile-screen-button"></i> Payme / Click</span>
+              </label>
+              <label class="pay-option">
+                <input type="radio" name="paymentMethod" value="Uzcard / Humo Card" />
+                <span><i class="fa-regular fa-credit-card"></i> Uzcard / Humo</span>
+              </label>
+              <label class="pay-option">
+                <input type="radio" name="paymentMethod" value="Cash on Delivery" />
+                <span><i class="fa-solid fa-money-bill-wave"></i> Cash on Delivery</span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">
+            Confirm Order <i class="fa-solid fa-check-circle"></i>
+          </button>
+        </form>
+
+        <div class="checkout-summary">
+          <h3>Order Summary</h3>
+          <div id="checkoutItemsList" class="checkout-items-list"></div>
+          <div class="checkout-totals">
+            <div class="summary-row"><span>Subtotal</span><span id="coSubtotal">0 UZS</span></div>
+            <div class="summary-row"><span>Delivery</span><span id="coDelivery">0 UZS</span></div>
+            <div class="summary-row total-row"><span>Total Payable</span><strong id="coTotal">0 UZS</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
